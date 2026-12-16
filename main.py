@@ -2,8 +2,7 @@
 """Snowman on his first beach job: the melting ice cream seller.
 
 Writes the bundled 1024x1024 picture to /output/entry.png.
-Standard library only, deterministic: the same bytes every run,
-so the two graded runs produce a byte-identical image.
+Standard library only, deterministic: the same bytes every run.
 """
 import os
 import shutil
